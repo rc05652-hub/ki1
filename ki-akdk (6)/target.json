@@ -1,0 +1,18 @@
+{
+    "include": [
+        {
+            "keyboard": "ki",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=-DINIT_EE_HANDS_LEFT",
+            "name": "ki_vial_left"
+        },
+        {
+            "keyboard": "ki",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=-DINIT_EE_HANDS_RIGHT",
+            "name": "ki_vial_right"
+        }
+    ]
+}
